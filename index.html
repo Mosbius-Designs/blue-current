@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blue Current — Mosbius Designs</title>
+  <link rel="stylesheet" href="current.css">
+</head>
+<body>
+  <main>
+    <svg class="light" viewBox="0 0 1080 1080" aria-hidden="true">
+      <defs>
+        <path id="crest" d="M145 648 C350 170 293 248 986 76 C835 339 698 251 536 564 C302 363 261 521 145 648Z"/>
+        <path id="wave" d="M130 965 C587 828 396 424 894 316 Q1140 286 1110 609 C637 564 510 895 130 965Z"/>
+        <linearGradient id="blue" gradientUnits="userSpaceOnUse" x2="1080">
+          <stop offset=".17" stop-color="#0b1840" stop-opacity="0"/>
+          <stop offset=".34" stop-color="#2557ff" stop-opacity=".59"/>
+          <stop offset=".54" stop-color="#00bbff"/>
+          <stop offset=".76" stop-color="#00eccf" stop-opacity=".49"/>
+          <stop offset=".91" stop-color="#00c0ce" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="violet" gradientUnits="userSpaceOnUse" x2="1080">
+          <stop offset=".25" stop-color="#3925ee" stop-opacity="0"/>
+          <stop offset=".45" stop-color="#4152ff"/>
+          <stop offset=".61" stop-color="#008dff"/>
+          <stop offset=".9" stop-color="#00bbfd" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="shadow">
+          <stop stop-color="#0c1027" stop-opacity=".87"/>
+          <stop offset="1" stop-color="#0c1027" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="soft"><feGaussianBlur stdDeviation="35"/></filter>
+        <filter id="edge"><feGaussianBlur stdDeviation="6"/></filter>
+      </defs>
+      <use href="#crest" fill="url(#blue)" filter="url(#soft)"/>
+      <use href="#crest" fill="url(#blue)" opacity=".23" filter="url(#edge)"/>
+      <ellipse cx="369" cy="509" rx="234" ry="204" fill="url(#shadow)"/>
+      <use href="#wave" fill="url(#violet)" filter="url(#soft)"/>
+      <use href="#wave" fill="url(#violet)" opacity=".38" filter="url(#edge)"/>
+    </svg>
+    <h1>What will you create today?</h1>
+    <div class="prompt">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 20h26M20 7v26"/></svg>
+      <input aria-label="Describe your idea" placeholder="Describe your idea">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="13.5" y="2" width="13" height="24" rx="6.5"/>
+        <path d="M8 16v3a12 12 0 0 0 24 0v-3M20 31v7m-6 0h12"/>
+      </svg>
+    </div>
+  </main>
+</body>
+</html>
